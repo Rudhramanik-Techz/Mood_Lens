@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoodLens Test Page</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 20px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+    }
+    
+    .container {
+      background: white;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    }
+    
+    h1 {
+      color: #8B5CF6;
+      margin-bottom: 10px;
+    }
+    
+    .subtitle {
+      color: #6B7280;
+      margin-bottom: 30px;
+    }
+    
+    .test-section {
+      margin-bottom: 30px;
+    }
+    
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #374151;
+    }
+    
+    textarea, input[type="text"] {
+      width: 100%;
+      padding: 12px;
+      border: 2px solid #E5E7EB;
+      border-radius: 8px;
+      font-size: 14px;
+      font-family: inherit;
+      resize: vertical;
+      transition: border-color 200ms;
+    }
+    
+    textarea:focus, input[type="text"]:focus {
+      outline: none;
+      border-color: #8B5CF6;
+    }
+    
+    .editable {
+      width: 100%;
+      min-height: 100px;
+      padding: 12px;
+      border: 2px solid #E5E7EB;
+      border-radius: 8px;
+      font-size: 14px;
+      background: white;
+    }
+    
+    .editable:focus {
+      outline: none;
+      border-color: #8B5CF6;
+    }
+    
+    .suggestions {
+      background: #F9FAFB;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 20px;
+      border-left: 4px solid #8B5CF6;
+    }
+    
+    .suggestions h3 {
+      margin-top: 0;
+      color: #8B5CF6;
+      font-size: 14px;
+    }
+    
+    .suggestions ul {
+      margin: 10px 0 0 0;
+      padding-left: 20px;
+    }
+    
+    .suggestions li {
+      margin: 8px 0;
+      color: #4B5563;
+      font-size: 13px;
+    }
+    
+    .emotion-tag {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 600;
+      margin-left: 8px;
+    }
+    
+    .joy { background: #FFF9C4; color: #F57F17; }
+    .anger { background: #FFEBEE; color: #C62828; }
+    .sadness { background: #E3F2FD; color: #1565C0; }
+    .fear { background: #EDE7F6; color: #4527A0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎭 MoodLens Test Page</h1>
+    <p class="subtitle">Use this page to test the MoodLens extension. Type in any field below!</p>
+    
+    <div class="test-section">
+      <label>Standard Textarea</label>
+      <textarea rows="4" placeholder="Type something here... (at least 8 characters)"></textarea>
+    </div>
+    
+    <div class="test-section">
+      <label>Single Line Input</label>
+      <input type="text" placeholder="Type a message...">
+    </div>
+    
+    <div class="test-section">
+      <label>Contenteditable Div (like Notion/Medium)</label>
+      <div class="editable" contenteditable="true">Click here and start typing...</div>
+    </div>
+    
+    <div class="test-section">
+      <label>Another Textarea (test multiple widgets)</label>
+      <textarea rows="3" placeholder="Test multiple text boxes on the same page..."></textarea>
+    </div>
+    
+    <div class="suggestions">
+      <h3>💡 Test Phrases by Emotion</h3>
+      <ul>
+        <li><strong>Joy:</strong> "I'm so happy and excited about this amazing day!" <span class="emotion-tag joy">😄 Joy</span></li>
+        <li><strong>Sadness:</strong> "I feel really down and disappointed about everything." <span class="emotion-tag sadness">😢 Sadness</span></li>
+        <li><strong>Anger:</strong> "This is absolutely infuriating and unacceptable!" <span class="emotion-tag anger">😠 Anger</span></li>
+        <li><strong>Fear:</strong> "I'm terrified and worried something bad will happen." <span class="emotion-tag fear">😨 Fear</span></li>
+        <li><strong>Surprise:</strong> "Wow, I can't believe this just happened!"</li>
+        <li><strong>Neutral:</strong> "The meeting is scheduled for 3pm tomorrow."</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

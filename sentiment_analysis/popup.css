@@ -1,0 +1,251 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 320px;
+  height: 420px;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  overflow: hidden;
+}
+
+.popup-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: 0;
+  overflow-y: auto;
+}
+
+.header {
+  background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  background: linear-gradient(135deg, #FFF 0%, #F3E8FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: 12px;
+  opacity: 0.9;
+  font-weight: 400;
+}
+
+.api-section {
+  padding: 20px;
+  border-bottom: 1px solid #F3F4F6;
+}
+
+.input-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.input-group {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.api-input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 2px solid #E5E7EB;
+  border-radius: 8px;
+  font-size: 13px;
+  font-family: monospace;
+  transition: border-color 200ms;
+}
+
+.api-input:focus {
+  outline: none;
+  border-color: #8B5CF6;
+}
+
+.toggle-btn {
+  padding: 10px 14px;
+  background: #F3F4F6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 200ms;
+}
+
+.toggle-btn:hover {
+  background: #E5E7EB;
+}
+
+.save-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 200ms, box-shadow 200ms;
+}
+
+.save-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+}
+
+.save-btn:active {
+  transform: translateY(0);
+}
+
+.save-status {
+  margin-top: 8px;
+  font-size: 12px;
+  text-align: center;
+  min-height: 18px;
+}
+
+.save-status.success {
+  color: #10B981;
+}
+
+.save-status.error {
+  color: #EF4444;
+}
+
+.settings-section {
+  padding: 20px;
+  border-bottom: 1px solid #F3F4F6;
+}
+
+.section-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 16px;
+}
+
+.toggle-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+}
+
+.toggle-label {
+  font-size: 13px;
+  color: #4B5563;
+}
+
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 44px;
+  height: 24px;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #D1D5DB;
+  transition: 300ms;
+  border-radius: 24px;
+}
+
+.toggle-slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: 300ms;
+  border-radius: 50%;
+}
+
+input:checked + .toggle-slider {
+  background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+}
+
+input:checked + .toggle-slider:before {
+  transform: translateX(20px);
+}
+
+.history-section {
+  padding: 20px;
+  flex: 1;
+}
+
+.emotion-chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  min-height: 40px;
+}
+
+.emotion-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 12px;
+  background: #F9FAFB;
+  border-radius: 12px;
+  border: 2px solid #E5E7EB;
+  transition: transform 200ms;
+}
+
+.emotion-chip:hover {
+  transform: scale(1.05);
+}
+
+.emotion-chip-emoji {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.emotion-chip-time {
+  font-size: 9px;
+  color: #9CA3AF;
+}
+
+.footer {
+  padding: 16px 20px;
+  background: #F9FAFB;
+  text-align: center;
+  font-size: 11px;
+  color: #6B7280;
+  border-top: 1px solid #E5E7EB;
+}
+
+.version {
+  margin-top: 4px;
+  font-size: 10px;
+  color: #9CA3AF;
+}

@@ -1,0 +1,44 @@
+# Environment variables (if you create one)
+.env
+.env.local
+.env.development
+.env.production
+
+# If you modify background.js with your token, uncomment this:
+# background.js
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build files (if you add a build process)
+dist/
+build/
+node_modules/
+
+# Logs
+*.log
+
+# Chrome extension packaging
+*.crx
+*.pem
+*.zip
+
+# Personal notes
+notes.txt
+TODO.txt

@@ -1,0 +1,92 @@
+╔══════════════════════════════════════════════════════════════╗
+║                    MOODLENS QUICK START                      ║
+║              Real-time Emotion Detection ✨                  ║
+╚══════════════════════════════════════════════════════════════╝
+
+📦 STEP 1: GET HUGGINGFACE API TOKEN
+────────────────────────────────────────────────────────────────
+1. Go to: https://huggingface.co/
+2. Sign up (free) or log in
+3. Go to: Settings → Access Tokens
+4. Click "New token"
+5. Name: "MoodLens"
+6. Permission: Read
+7. Copy the token (starts with hf_)
+
+💡 DEV TIP: Want to skip the popup? See DEV_CONFIG.md for
+   hardcoding your token directly in background.js!
+
+🔧 STEP 2: LOAD EXTENSION IN CHROME
+────────────────────────────────────────────────────────────────
+1. Open Chrome
+2. Type in address bar: chrome://extensions/
+3. Turn ON "Developer mode" (toggle top-right)
+4. Click "Load unpacked" button
+5. Select the "sentiment_analysis" folder
+6. Done! MoodLens icon appears in toolbar
+
+⚙️ STEP 3: CONFIGURE API TOKEN
+────────────────────────────────────────────────────────────────
+1. Click MoodLens icon in Chrome toolbar
+2. Paste your HuggingFace token
+3. Click "Save Key"
+4. See green checkmark ✓
+
+🎉 STEP 4: TEST IT!
+────────────────────────────────────────────────────────────────
+1. Open test.html in Chrome (or any website)
+2. Click in any text box
+3. Type: "I'm so happy and excited!"
+4. Watch the emoji bubble appear! 😄
+
+📍 WHERE TO TEST
+────────────────────────────────────────────────────────────────
+✓ Twitter/X - compose tweets
+✓ Gmail - compose emails  
+✓ Reddit - write comments
+✓ Notion - editor
+✓ Any website with text boxes!
+
+⚡ FEATURES
+────────────────────────────────────────────────────────────────
+• Real-time emotion detection
+• 7 emotions: joy, anger, fear, disgust, sadness, surprise, neutral
+• Cute animated emoji bubbles
+• Confidence percentage
+• Sound effects (optional)
+• Dark mode support
+• Works on ALL websites
+
+🎨 EMOTIONS & EMOJIS
+────────────────────────────────────────────────────────────────
+😄 Joy       - Happy, excited, positive
+😠 Anger     - Mad, frustrated, annoyed
+😨 Fear      - Scared, worried, anxious
+🤢 Disgust   - Revolted, grossed out
+😢 Sadness   - Sad, disappointed, down
+😲 Surprise  - Shocked, amazed, wow
+😐 Neutral   - Calm, factual, plain
+
+🔍 TROUBLESHOOTING
+────────────────────────────────────────────────────────────────
+Widget not showing?
+→ Check "Enable MoodLens" is ON in popup
+→ Type at least 8 characters
+→ Refresh the page
+
+API key error?
+→ Make sure token starts with hf_
+→ Click "Save Key" after pasting
+
+Offline error?
+→ Check internet connection
+→ Verify token is valid
+→ Wait a minute (rate limits)
+
+📚 MORE INFO
+────────────────────────────────────────────────────────────────
+• Full guide: README.md
+• Detailed install: INSTALLATION.md
+• Test page: test.html
+
+💜 Made with HuggingFace AI

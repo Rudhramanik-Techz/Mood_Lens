@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoodLens</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header class="header">
+      <h1 class="title">MoodLens ✨</h1>
+      <p class="subtitle">Emotion detection as you type</p>
+    </header>
+
+    <section class="api-section">
+      <label class="input-label">HuggingFace API Token</label>
+      <div class="input-group">
+        <input type="password" id="apiToken" class="api-input" placeholder="hf_...">
+        <button id="toggleToken" class="toggle-btn" title="Show/Hide">👁️</button>
+      </div>
+      <button id="saveToken" class="save-btn">Save Key</button>
+      <div id="saveStatus" class="save-status"></div>
+    </section>
+
+    <section class="settings-section">
+      <h3 class="section-title">Settings</h3>
+      
+      <div class="toggle-item">
+        <span class="toggle-label">Enable MoodLens</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="enableToggle" checked>
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-item">
+        <span class="toggle-label">Show confidence %</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="confidenceToggle" checked>
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-item">
+        <span class="toggle-label">Auto-hide after 3s</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="autoHideToggle">
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-item">
+        <span class="toggle-label">Sound effects</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="soundToggle" checked>
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <section class="history-section">
+      <h3 class="section-title">Recent Emotions</h3>
+      <div id="emotionHistory" class="emotion-chips"></div>
+    </section>
+
+    <footer class="footer">
+      <p>Made with 💜 using HuggingFace</p>
+      <p class="version">v1.0.0</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
