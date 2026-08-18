@@ -124,10 +124,4 @@ Built with:
 - Pure CSS animations
 - Web Audio API for sounds
 
-## License
 
-MIT License - Feel free to modify and use!
-
-## Credits
-
-Made with 💜 using HuggingFace's emotion detection model
